@@ -1,0 +1,2 @@
+source D:/DATN/App/Espressif/frameworks/ESP32_SPI/Master_SPI/build/bootloader/gdbinit/symbols
+source D:/DATN/App/Espressif/frameworks/ESP32_SPI/Master_SPI/build/bootloader/gdbinit/connect
